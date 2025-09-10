@@ -1,0 +1,34 @@
+.meta-content{
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    // justify-content: center;
+    max-width: 672px;
+    @include max(767.9){
+        justify-content: center;
+    }
+    .meta-link{
+         padding-top: 22px;
+         @include max(767.98){
+            padding-top: 12px;
+         }
+        .btn{
+
+            font-size: 16px;
+            @include max(1199.98){
+                font-size: 15px;
+            }
+            @include max(767.98){
+                font-size: 14px;
+                
+            }
+            @include max(575.9){
+                min-width: 190px;
+            }
+            span{
+                padding-left: 10px;
+                font-size: 12px;
+            }
+        }
+    }
+}

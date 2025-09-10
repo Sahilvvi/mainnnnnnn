@@ -1,0 +1,21 @@
+.logo-slider{
+    display: flex;
+    justify-content: center;
+    .swiper-wrapper{
+        width: auto;
+        display: inline-flex;
+    }
+    .swiper-slide{
+        display: inline-block;
+        width: auto;
+        &:nth-last-of-type(1){
+            margin-right: 0px!important;
+        }
+        @include max(767.9){
+            img{
+                zoom: 0.8;
+            }
+        }
+    }
+}
+

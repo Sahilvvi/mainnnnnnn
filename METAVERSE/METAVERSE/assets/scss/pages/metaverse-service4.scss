@@ -1,0 +1,283 @@
+@import '../mixins/page-includes';
+
+@import './components/contact-sec';
+
+@import './components/service-listing';
+ 
+@import './components/contact-sec';
+
+@import './components/novac-card';
+
+@import './components/half-image-half-content';
+
+@import './components/tick-list';
+
+@import './components/logo-slider';
+
+@import './components/contact-sec'; 
+
+
+
+//banner-sec 
+.banner-sec{
+    background-image: url("../../../assets/images/metaverse/service-1/bg.png");
+    background-repeat: no-repeat;
+    background-position: right  0 bottom;
+    position: relative;
+    overflow: hidden; 
+
+    
+    
+    @include max(1199.98){
+        background-position: left  0 bottom;
+    }
+    @include max(767.98){
+        background-size: cover;
+     
+        
+    }
+    &:before{
+        content: "";
+        opacity: 1;
+        width: 100%;
+        height: 100%;
+        display: block;
+        position: absolute;
+       
+        pointer-events: none;
+        
+        right: 0;
+        
+        background-image:url("../../../assets/images/metaverse/service-2/png/bg.png");
+          
+        background-repeat: no-repeat;
+        @include max(767.98){
+            top: 0;
+            height: 100%;
+            background-position: right -300px bottom 0;
+             background-size: cover;
+        }
+    }
+    .banner-content{
+        max-width: 100%;
+        .banner-sub-heading{
+            .h2{
+                br{
+                    @include max(575.98){
+                        display: none;
+                    }
+                }
+            }
+        }
+        .banner-desc{
+            br{
+               @include max(767.98){
+                   display: none;
+               }
+            }
+       }
+    }
+}
+//virtual-environment  
+
+.virtual-environment{
+    .meta-description {
+        .h4 {
+
+            line-height: 51px;
+            margin-bottom: 27px;
+            margin-top: 30px;
+
+            @include max(1199.98) {
+                line-height: 42px;
+                font-size: 31px;
+            }
+
+            @include max(767.98) {
+                line-height: 33px;
+                font-size: 22px;
+                margin-bottom: 51px;
+            }
+        }
+
+    }
+}
+
+//vm-desc-sec
+.vm-desc-sec{
+    .vm-desc-content{
+        
+        width: 100%;
+        max-width: 1140px;
+        margin: 0 auto;     
+    }
+    P{
+        line-height: 36px;
+        @include max(1199.98){
+            line-height: 31px;
+        }
+        @include max(767.98){
+            line-height: 26px;
+        }
+    }
+}
+
+//novac-card section
+
+.bg-gradient-purple{
+    position: relative;
+    &::before{
+        content: "";
+        opacity: 1;
+        width: 100%;
+        height: 100%;
+        display: block;
+        position: absolute;
+       
+        pointer-events: none;
+        top: -100px;
+        right: 0;
+        
+        background-image:url("../../../assets/images/metaverse/service-1/bg-gradient-2.png");
+        background-position: left bottom;
+        background-size: contain;
+        background-repeat: no-repeat;
+        pointer-events: none;
+        @include max(1199.98){
+            opacity: 0.6;
+        }
+        @include max(767.98){
+            display: none;
+        }
+    }
+}
+
+.novac-heading{
+    .h4{
+        @include max(767.98){
+            font-size: 28px;
+        }
+    }
+    padding-bottom: 73px;
+    @include max(1199.98){
+        padding-bottom: 44px;
+    }
+    @include max(767.98){
+        padding-bottom: 14px;
+    }
+
+}
+//accrordions ection
+.bg-gradient-orange{
+    position: relative;
+    background-position: 100% 50%;
+    &::after{
+        content: "";
+        opacity: 1;
+        width: 100%;
+        
+        display: block;
+        position: absolute;
+       
+        pointer-events: none;
+        top: 0px;
+        right: 0;
+        
+        background-image:url("../../../assets/images/metaverse/service-2/webp/bg-gradient-orange.webp");
+        background-position: right 0;
+        background-size: 482px;
+        background-repeat: no-repeat;
+        pointer-events: none;
+        @include max(1199.98){
+            opacity: 0.6;
+        }
+        
+        @include max(767.98){
+            display: none;
+        }
+    }
+}
+//half-content-half-image
+.my-auto{
+    @include max(767.98){
+        padding-bottom: 22px;
+    }
+}
+.meta-description{
+    .h4{
+        margin-bottom: 27px;
+        line-height: 51px;
+        @include max(1199.98){
+            line-height: 44.5px;
+        }
+        @include max(767.98){
+            line-height: 38px;
+            font-size: 28px;
+        }
+    }
+}
+
+//industry card section
+.novac-industry-title{
+    padding-bottom: 88px;
+    .h4{
+        @include max(767.98){
+            font-size: 28px;
+        }
+    }
+
+    @include max(1199.98){
+        padding-bottom: 59.5px;
+    }
+    @include max(767.98){
+        padding-bottom: 31px;
+    }
+}
+
+.ic-col{
+    @include max(1199.98){
+        padding-top: 25px;
+        padding-bottom: 25px;
+    }
+
+}
+.industry-card-div{
+    height: 100%;
+    .industry-card{
+        display: flex;
+        justify-content: space-between;
+        flex-direction: column;
+        height: 100%;
+        .ic-image{
+            padding-bottom: 42px;
+            max-width: 177px;
+            margin: auto;
+            @include max(767.98){
+                padding-bottom: 0;
+            }
+        }   
+        .ic-content{
+            height: 100%;
+            @include max(576){
+                margin-top: -24px;
+            
+            }
+        }  
+    }
+}
+.logo-slider-section{
+    .logo-slider-title{
+        padding-bottom: 73px;
+        @include max(1199.98){
+            padding-bottom: 43.5px;
+        }
+        @include max(767.98){
+            padding-bottom: 31px;
+        }
+        .h4{
+            @include max(767.98){
+                font-size: 28px;
+            }
+        }
+    }
+}

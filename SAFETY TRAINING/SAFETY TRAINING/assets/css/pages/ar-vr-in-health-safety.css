@@ -1,0 +1,127 @@
+.metaverse-banner.bg .blog-banner-area {
+    display: grid;
+    grid-template-columns: 55% 42%;
+    align-items: center;
+    gap: 30px;
+    margin-top: 60px;
+    width: 85%;
+    margin: auto;
+    margin-top: 60px;
+}
+
+.automotive .auto-area {
+    display: grid;
+    grid-template-columns: 50% 50%;
+    width: 85%;
+    margin: auto;
+    align-items: center;
+}
+
+.manufacturing .m-title p {
+    text-align: center;
+    width: 60%;
+    margin: auto;
+    padding-bottom: 40px;
+}
+
+.automotive .auto-area .a-text p {
+    line-height: 26px;
+    width: 90%;
+}
+
+.show-desktop {
+    display: none;
+}
+
+@media (min-width: 768px) {
+    .show-desktop {
+        display: block;
+    }
+    .automotive .auto-area {
+        display: grid;
+        grid-template-columns: auto auto;
+        align-items: center;
+        gap: 30px;
+        width: 85%;
+    }
+    .manufacturing .manufacturing-area {
+        display: flex;
+        margin-bottom: 0px;
+        width: 85%;
+    }
+    .manufacturing .manufacturing-area.lc {
+        display: flex;
+        width: 85%;
+        flex-direction: row;
+    }
+    .benefits .b-title p {
+        text-align: center;
+        width: 68%;
+        margin: auto;
+        padding-bottom: 40px;
+    }
+    .benefits .benefits-area {
+        display: grid;
+        grid-template-columns: auto auto;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 25px;
+        flex-direction: column-reverse;
+        width: 100%;
+    }
+    .metaverse-banner.bg .blog-banner-area .bb-cont {
+        text-align: left;
+    }
+}
+
+@media(max-width: 767px) {
+    .why-novac-mob label.cw-tab-label::after {
+        top: auto;
+    }
+    .metaverse-banner.bg .blog-banner-area {
+        display: grid;
+        grid-template-columns: auto;
+        justify-content: flex-end;
+        gap: 80px;
+        margin-top: 80px;
+        width: 100%;
+    }
+    .automotive .auto-area {
+        display: grid;
+        grid-template-columns: auto;
+        align-items: center;
+        gap: 30px;
+        width: 100%;
+    }
+    .manufacturing .m-title p {
+        text-align: center;
+        width: 100%;
+        margin: auto;
+        padding-bottom: 40px;
+    }
+    .manufacturing .manufacturing-area {
+        display: grid;
+        grid-template-columns: auto;
+        align-items: center;
+        gap: 30px;
+        margin-bottom: s0px;
+        width: 100%;
+        margin-bottom: 30px;
+    }
+    .automotive .auto-area .a-text p {
+        line-height: 26px;
+        width: 100%;
+    }
+}
+
+@media(min-width: 768px) {
+    .manufacturing .manufacturing-area {
+        margin-bottom: 40px;
+    }
+}
+
+@media(min-width: 1024px) {
+    .metaverse-banner.bg .blog-banner-area h2 {
+        display: block;
+    }
+}
